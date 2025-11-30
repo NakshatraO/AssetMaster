@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AssetMaster</title>
+    <link rel="icon" type="image/png"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbzOhEz7cltubh59oai3cTG3euDQvtAK4rJQ&s">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+    <div class="container mx-auto px-6">
+
+        <nav class="bg-white fixed top-0 left-0 right-0 z-10 shadow">
+            <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-gray-900">AssetMaster</h1>
+                <div class="hidden md:flex space-x-3">
+                    <a href="https://wealthelite.in/advisor-login" target="_blank" rel="noopener noreferrer"
+                        class="px-4 py-2 bg-blue-700 text-white hover:bg-blue-800 transition">
+                        Advisor Login
+                    </a>
+                    <a href="https://wealthelite.in/client-login" target="_blank" rel="noopener noreferrer"
+                        class="px-4 py-2 bg-green-700 text-white hover:bg-green-800 transition">
+                        Investor Login
+                    </a>
+                </div>
+
+                <button id="menu-btn" class="md:hidden flex flex-col space-y-1 focus:outline-none">
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-3">
+                <a href="https://wealthelite.in/advisor-login" target="_blank" rel="noopener noreferrer"
+                    class="block py-2 px-4 text-white font-semibold bg-blue-700 hover:bg-blue-800 transition">
+                    Advisor Login
+                </a>
+                <a href="https://wealthelite.in/client-login" target="_blank" rel="noopener noreferrer"
+                    class="block py-2 px-4 text-white font-semibold bg-green-700 hover:bg-green-800 transition">
+                    Investor Login
+                </a>
+            </div>
+
+
+        </nav>
+
+
+
+        <section class="relative pt-40 pb-20 mt-0">
+            <div class="absolute inset-0 mt-20">
+                <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80"
+                    alt="Financial Planning" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-white bg-opacity-70"></div>
+            </div>
+            <div class="relative z-10 text-center max-w-3xl mx-auto px-6">
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 text-gray-900">
+                    Empowering Your Financial Journey
+                </h2>
+                <p class="text-lg text-gray-800 mb-6">
+                    Plan your retirement, achieve life goals, and invest smartly with AssetMaster.
+                    We help you grow and secure your future with personalized financial solutions.
+                </p>
+                <a href="#whyChooseUS"
+                    class="inline-block px-6 py-3 bg-blue-700 text-white font-semibold shadow hover:bg-blue-800 transition">
+                    Why Choose Us?
+                </a>
+            </div>
+        </section>
+
+
+
+        <section id="services" class="py-20">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-gray-900 mb-4">Our Services</h3>
+                <p class="text-gray-600 max-w-3xl mx-auto text-lg">
+                    At AssetMaster, we provide tailored financial solutions designed to help you achieve stability,
+                    growth, and long-term security.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-10">
+                <div class="relative h-64 group shadow-lg overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h4 class="text-2xl font-semibold text-white">Retirement Planning</h4>
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-70 opacity-0 group-hover:opacity-100 flex items-center justify-center text-center transition duration-300 p-6">
+                        <p class="text-white">Secure your golden years with proven strategies to protect and grow your
+                            retirement savings.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-64 group shadow-lg overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h4 class="text-2xl font-semibold text-white">Child Education</h4>
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-70 opacity-0 group-hover:opacity-100 flex items-center justify-center text-center transition duration-300 p-6">
+                        <p class="text-white">Plan ahead for your child’s education with financial solutions that ensure
+                            a secure future.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-64 group shadow-lg overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h4 class="text-2xl font-semibold text-white">Mutual Fund Investments</h4>
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-70 opacity-0 group-hover:opacity-100 flex items-center justify-center text-center transition duration-300 p-6">
+                        <p class="text-white">Grow and diversify your wealth with carefully chosen mutual fund
+                            portfolios.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-64 group shadow-lg overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <h4 class="text-2xl font-semibold text-white">Wealth Management</h4>
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-black bg-opacity-70 opacity-0 group-hover:opacity-100 flex items-center justify-center text-center transition duration-300 p-6">
+                        <p class="text-white">Comprehensive wealth management strategies to grow, protect, and transfer
+                            your assets effectively.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="whyChooseUS" class="py-24 bg-blue-50 border-b border-gray-200 mb-16">
+            <div class="text-center px-4 mb-16">
+                <h3 class="text-4xl font-bold text-gray-900 mb-4">Why Choose Us</h3>
+                <p class="text-gray-600 max-w-3xl mx-auto text-lg">
+                    Trusted by thousands of clients, <span class="font-semibold text-indigo-600">AssetMaster</span> is
+                    committed to expertise, transparency, and client-first solutions.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 px-4">
+
+                <div class="bg-white shadow-md overflow-hidden border border-gray-200">
+                    <img src="https://www.citma.org.uk/static/derivatives/790x526_highestperformance_/48b9dd86-b07a-4567-9d97e3bea0c770af.f1a0810d-d3b3-4a5b-b6a893b733d38a1a.jpg"
+                        alt="Expert Guidance" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">Expert Guidance</h4>
+                        <p class="text-gray-600">Personalized financial solutions crafted by professionals who
+                            understand your goals.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-md overflow-hidden border border-gray-200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXA_J5hgZBbtbANb-tQQjgKPosdhLXdPv-GA&s"
+                        alt="Transparency" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">Transparency</h4>
+                        <p class="text-gray-600">No hidden charges, full clarity in every step of your financial
+                            journey.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-md overflow-hidden border border-gray-200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYBStB2LqfmYQtD41fk1IfxYLnnCm5R-gJyw&s"
+                        alt="Dedicated Support" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">Dedicated Support</h4>
+                        <p class="text-gray-600">Always by your side, guiding you in every step of your financial
+                            growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="relative bg-gradient-to-b from-blue-900 to-blue-950 text-white py-20 px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-6">
+                    Invest with Confidence. Grow with Clarity.
+                </h2>
+                <p class="text-lg md:text-xl text-gray-200 mb-12">
+                    At AssetMaster, we make investing simple, transparent, and reliable so your financial journey stays
+                    stress-free.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10 max-w-5xl mx-auto">
+                <div>
+                    <div
+                        class="w-12 h-12 border border-gray-300 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-xl font-semibold">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Personalized Planning</h3>
+                    <p class="text-gray-300">
+                        Get expert strategies tailored to your goals and lifestyle.
+                    </p>
+                </div>
+
+                <div>
+                    <div
+                        class="w-12 h-12 border border-gray-300 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-xl font-semibold">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Transparent Process</h3>
+                    <p class="text-gray-300">
+                        No hidden fees. Every decision is explained clearly at each step.
+                    </p>
+                </div>
+
+                <div>
+                    <div
+                        class="w-12 h-12 border border-gray-300 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-xl font-semibold">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Ongoing Support</h3>
+                    <p class="text-gray-300">
+                        Our experts are always with you, ready to guide and support whenever needed.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="py-20 bg-white border-b border-gray-200 mt-16">
+            <div class="text-center mb-12">
+                <h3 class="text-4xl font-bold text-gray-900 mb-4">What Our Clients Say</h3>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Genuine feedback from people who trusted AssetMaster with their financial journey.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition duration-300">
+                    <div class="text-gray-700 italic relative">
+                        AssetMaster helped me plan my retirement effectively. Their team is very supportive and
+                        professional.
+                    </div>
+                    <h4 class="mt-6 font-semibold text-black text-lg">– Rajesh Kumar</h4>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition duration-300">
+                    <div class="text-gray-700 italic relative">
+                        The best investment guidance I’ve received. They are transparent and very approachable.
+                    </div>
+                    <h4 class="mt-6 font-semibold text-black text-lg">– Neha Singh</h4>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="faqs" class="py-20 bg-gray-50 border-b border-gray-200">
+            <div class="text-center mb-12 px-4">
+                <h3 class="text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h3>
+                <p class="text-gray-600 max-w-3xl mx-auto text-lg">
+                    Find answers to some of the most common questions our clients ask.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto px-4 space-y-4">
+                <div class="border border-gray-200 p-6 bg-white rounded-xl shadow-sm transition hover:shadow-md">
+                    <button class="w-full flex justify-between items-center text-left faq-toggle">
+                        <span class="text-lg font-semibold text-gray-900">What services does AssetMaster provide?</span>
+                        <span class="text-xl text-blue-600 font-bold">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 faq-content hidden">
+                        AssetMaster provides personalized financial solutions including retirement planning, wealth
+                        management, mutual fund investments, and child education planning.
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 p-6 bg-white rounded-xl shadow-sm transition hover:shadow-md">
+                    <button class="w-full flex justify-between items-center text-left faq-toggle">
+                        <span class="text-lg font-semibold text-gray-900">How do I start working with
+                            AssetMaster?</span>
+                        <span class="text-xl text-blue-600 font-bold">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 faq-content hidden">
+                        Simply contact us through our website or call our support team. We will schedule a consultation
+                        to understand your financial goals and recommend the best solutions.
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 p-6 bg-white rounded-xl shadow-sm transition hover:shadow-md">
+                    <button class="w-full flex justify-between items-center text-left faq-toggle">
+                        <span class="text-lg font-semibold text-gray-900">Are there any hidden fees?</span>
+                        <span class="text-xl text-blue-600 font-bold">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 faq-content hidden">
+                        No, AssetMaster is fully transparent. All fees and charges are clearly explained upfront before
+                        you make any commitment.
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 p-6 bg-white rounded-xl shadow-sm transition hover:shadow-md">
+                    <button class="w-full flex justify-between items-center text-left faq-toggle">
+                        <span class="text-lg font-semibold text-gray-900">Is this an official WealthElite website?</span>
+                        <span class="text-xl text-blue-600 font-bold">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 faq-content hidden">
+                        No, this is a personal landing page created for client convenience. Investor and Advisor logins redirect to the official WealthElite platform.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <script>
+            document.querySelectorAll('.faq-toggle').forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const symbol = button.querySelector('span:last-child');
+                    const open = !content.classList.contains('hidden');
+
+                    document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                    document.querySelectorAll('.faq-toggle span:last-child').forEach(s => s.textContent = '+');
+
+                    if (!open) {
+                        content.classList.remove('hidden');
+                        symbol.textContent = '–';
+                    }
+                });
+            });
+        </script>
+
+
+
+        <footer class="bg-blue-50 text-gray-800 py-10">
+            <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h4 class="text-2xl font-bold mb-3 text-blue-700">AssetMaster</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Empowering you with financial clarity, trusted advice, and smart investment solutions.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="font-semibold mb-3 text-blue-700">Quick Links</h5>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="#services" class="hover:text-blue-700">Services</a></li>
+                        <li><a href="#faqs" class="hover:text-blue-700">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-semibold mb-3 text-blue-700">Get in Touch</h5>
+                    <p class="text-gray-600 text-sm">📞 +91 99999 99999</p>
+                    <p class="text-gray-600 text-sm">✉️ support@assetmaster.com</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-300 mt-8 pt-4 text-sm text-gray-500 text-center">
+                © 2025 AssetMaster. All rights reserved.
+            </div>
+        </footer>
+
+
+
+        <script>
+            const btn = document.getElementById('menu-btn');
+            const menu = document.getElementById('mobile-menu');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        </script>
+
+    </div>
+</body>
+
+</html>
